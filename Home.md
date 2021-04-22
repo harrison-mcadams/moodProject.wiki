@@ -23,7 +23,7 @@ We used a dedicated, always-internet-connected server for this.
 
 `00 01 * * * bash /Users/USERNAME/parseEmail.sh`
 
-Here, the first line sends the mood query email at 8 PM nightly using msmtp. The second line instructs the server to retrieve email daily at midnight. The third line is the daily command to parse the contents of the emails extract date, mood, and comments in CSV format (our version of parseEmail.sh is included in our repo).
+Here, the first line sends the mood query email at 8 PM nightly using msmtp. The second line instructs the server to retrieve email daily at midnight. The third line is the daily command to parse the contents of the emails in order to extract date, mood, and comments in CSV format (our version of parseEmail.sh is included in our repo).
 
 ### 3) Collect and analyze the data: 
 The parsing routine is expecting email responses in the same basic format: your numerical mood rating (we used a 0-10 scale and allowed decimal places) followed by a single period, with the rest of the contents of the reply being stored as the day's comment.
