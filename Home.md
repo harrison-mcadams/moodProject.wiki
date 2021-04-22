@@ -1,6 +1,6 @@
 Welcome to the moodProject wiki!
 
-# Use
+# Use:
 Each day, you log your mood by responding to an email automatically sent to you at a time of your choosing. These responses can include a numerical mood rating as well as associated comments (think journal entry, or something that allows your to look up dates associated with specific keywords).
 
 # Set-Up:
