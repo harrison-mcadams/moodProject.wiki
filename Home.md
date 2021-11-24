@@ -11,7 +11,7 @@ Automating the mood querying takes a couple of different steps:
 
 ## 1) Create a gmail account
 Straightforward. Certain configurations will be necessary to make gmail play nice with the client described below.
-Specifically you will need to enable "less secure apps" in Gmail.
+Specifically you will need to 1) turn on two-step verification and 2) create a device-specific password
 
 ## 2) Automate sending and retrieval of emails from that gmail account
 We used a dedicated, always-internet-connected server for this.
