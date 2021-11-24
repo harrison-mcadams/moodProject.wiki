@@ -16,7 +16,8 @@ Specifically you will need to 1) turn on two-step verification and 2) create a d
 ## 2) Automate sending and retrieval of emails from that gmail account
 We used a dedicated, always-internet-connected server for this.
 * Install msmtp, and configure it to work with your new gmail account
-* Set up crontab to automatically use msmptm to send daily mood query email via the command `crontab -e` in terminal. Our crontab looks as follows:
+* Install getmail, and configure it to work with the gmail account
+* Set up crontab to automatically use msmtp to send daily mood query email via the command `crontab -e` in terminal. Our crontab looks as follows:
 
 `00 20 * * * echo "Subject: Please rate your mood from today on a scale of 0-10." | /usr/local/bin/msmtp -a gmail YOUREMAILADDRESS@gmail.com`
 
